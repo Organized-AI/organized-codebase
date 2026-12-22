@@ -10,6 +10,8 @@ version: 1.0.0
 
 # Stop Verification Evidence Hook
 
+For the executable general task-loop pilot and its limits, see [task-loop-evidence.md](task-loop-evidence.md). The Helix-specific contract below is unchanged.
+
 ## Purpose
 
 Prevent "looks done to me" completions.

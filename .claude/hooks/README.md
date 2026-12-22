@@ -22,6 +22,8 @@ These hook specs pair with the Boris guide's recommendations to keep the scaffol
 | `session-start-ablation-check.md` | `SessionStart` | Detect scaffold drift after model upgrades and recommend `/ablate` |
 | `stop-verification-evidence.md` | `Stop` | Block completion claims that have no verification surface or evidence summary; in Helix mode, require a complete per-checkpoint evidence bundle (tests, visual verdict, reviewer verdicts) |
 
+For the opt-in executable task-loop pilot, see [task-loop-evidence.md](task-loop-evidence.md). It leaves kata and Helix unchanged.
+
 Recommended companions:
 - `/ablate`
 - `/outcome-prompt`

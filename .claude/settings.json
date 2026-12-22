@@ -74,6 +74,11 @@
             "type": "command",
             "command": "npx kata hook stop-conditions",
             "timeout": 30
+          },
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/task-loop-evidence.cjs\" stop",
+            "timeout": 30
           }
         ]
       }

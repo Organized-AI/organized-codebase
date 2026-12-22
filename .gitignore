@@ -230,3 +230,6 @@ site/
 .kiro/steering/byterover-rules.md
 .qoder/rules/byterover-rules.md
 .augment/rules/byterover-rules.md
+
+# Local task-loop check output; may contain logs
+/planning/task-loop/*/verify/.stop-evidence/
